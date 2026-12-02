@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Event Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>CampusEvents</h1>
+    <nav>
+      <a href="#events">Events</a>
+      <a href="#register">Register</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Annual Tech Fest 2026</h2>
+    <p>Register now and join the fun!</p>
+  </section>
+
+  <section id="events" class="grid">
+    <div class="card">
+      <h3>Hackathon</h3>
+      <p>12 Nov | Main Hall</p>
+    </div>
+    <div class="card">
+      <h3>Cultural Night</h3>
+      <p>14 Nov | Auditorium</p>
+    </div>
+    <div class="card">
+      <h3>Sports Meet</h3>
+      <p>16 Nov | Ground</p>
+    </div>
+  </section>
+
+  <section id="register">
+    <h2>Event Registration</h2>
+    <form id="regForm">
+      <input type="text" placeholder="Name" required>
+      <input type="email" placeholder="Email" required>
+      <select>
+        <option>Hackathon</option>
+        <option>Cultural Night</option>
+        <option>Sports Meet</option>
+      </select>
+      <button type="submit">Register</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
